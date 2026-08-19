@@ -1,0 +1,24 @@
+{
+  "name": "multi-agent-news-verifier-backend",
+  "version": "1.0.0",
+  "description": "Express + SQLite backend powering the multi-agent news verification pipeline.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "eval": "node eval.js",
+    "test:ollama": "node test-ollama.js"
+  },
+  "keywords": ["news", "verification", "llm", "ollama", "express"],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "axios": "^1.14.0",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.0",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "sqlite3": "^6.0.1"
+  }
+}

@@ -1,0 +1,33 @@
+# --- Environment files (keep examples, ignore real values) ---
+.env
+.env.*
+!.env.example
+
+# --- Node.js ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Logs ---
+*.log
+logs/
+
+# --- SQLite Database ---
+*.sqlite
+database.sqlite
+
+# --- OS / editor scratch ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# --- Python virtualenv (kept for parity with repo conventions) ---
+.venv/
+__pycache__/
+*.pyc
+
+# --- Build artefacts ---
+dist/
+build/

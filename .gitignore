@@ -1,0 +1,39 @@
+# ============================================================
+# Multi-Agent News Verifier — Root .gitignore
+# ============================================================
+
+# --- Environment files (keep examples, ignore real values) ---
+.env
+.env.*
+!.env.example
+
+# --- Logs ---
+*.log
+logs/
+
+# --- OS / editor scratch ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+
+# --- Node ---
+**/node_modules/
+
+# --- Build artefacts ---
+**/dist/
+**/build/
+
+# --- SQLite / data ---
+*.sqlite
+*.sqlite-journal
+**/database.sqlite
+
+# --- Deployment state ---
+.vercel/
+.ngrok/
